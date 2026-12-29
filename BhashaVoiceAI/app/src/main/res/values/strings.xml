@@ -1,0 +1,96 @@
+<resources>
+    <string name="app_name">BhashaVoice AI</string>
+
+    <string name="title_recording">Record Document</string>
+    <string name="language_select">Language</string>
+    <string name="auto_detect">Auto-detect language</string>
+    <string name="record_start">Start Recording</string>
+    <string name="record_stop">Stop Recording</string>
+    <string name="record_pause">Pause</string>
+    <string name="record_resume">Resume</string>
+    <string name="record_duration">Duration</string>
+    <string name="transcription_hint">Transcribed text will appear here…</string>
+    <string name="button_save">Save Document</string>
+    <string name="button_export">Export</string>
+    <string name="button_new_document">New Document</string>
+    <string name="button_templates">Templates</string>
+    <string name="button_settings">Settings</string>
+
+    <string name="document_title">Document Title</string>
+    <string name="title_hint">Enter document title (e.g., Affidavit, Notice)</string>
+    <string name="document_type">Document Type</string>
+    <string name="date">Date</string>
+
+    <string name="cmd_new_paragraph">New paragraph</string>
+    <string name="cmd_full_stop">Full stop</string>
+    <string name="cmd_comma">Comma</string>
+    <string name="cmd_colon">Colon</string>
+    <string name="cmd_semicolon">Semicolon</string>
+    <string name="cmd_question_mark">Question mark</string>
+    <string name="cmd_new_line">Next line</string>
+
+    <string name="title_editor">Document Editor</string>
+    <string name="hint_editor">Edit your document here…</string>
+    <string name="find_replace">Find &amp; Replace</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="font_size">Font Size</string>
+    <string name="bold">Bold</string>
+    <string name="align_left">Align Left</string>
+    <string name="align_center">Align Center</string>
+    <string name="align_justify">Align Justify</string>
+    <string name="page_preview">Page Preview</string>
+    <string name="autosave_on">Autosave on</string>
+    <string name="saved">Saved</string>
+    <string name="save_error">Failed to save</string>
+    <string name="delete_confirm">Delete this document?</string>
+    <string name="delete_action">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="title_library">Saved Documents</string>
+    <string name="no_documents">No saved documents</string>
+    <string name="search_docs">Search documents</string>
+    <string name="sort_date">Sort by date</string>
+    <string name="export_document">Export Document</string>
+
+    <string name="export_pdf">PDF</string>
+    <string name="export_docx">Word (DOCX)</string>
+    <string name="export_txt">Text (TXT)</string>
+    <string name="exporting">Exporting…</string>
+    <string name="export_done">Exported successfully</string>
+    <string name="export_failed">Export failed</string>
+    <string name="share_with">Share with</string>
+    <string name="print_document">Print</string>
+
+    <string name="title_templates">Templates</string>
+    <string name="template_legal_app">Legal Application</string>
+    <string name="template_affidavit">Affidavit</string>
+    <string name="template_notice">Notice</string>
+    <string name="template_declaration">Declaration</string>
+    <string name="template_agreement">Agreement</string>
+    <string name="template_letter">Letter</string>
+    <string name="template_complaint">Complaint</string>
+    <string name="template_blank">Blank Document</string>
+    <string name="template_disclaimer">Templates are editable drafting formats, not legally verified documents.</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="settings_language">Language Settings</string>
+    <string name="settings_model">Model Management</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_offline">Offline mode (no internet required)</string>
+    <string name="settings_model_download">Download speech model</string>
+    <string name="settings_model_downloaded">Model downloaded</string>
+    <string name="settings_model_not_downloaded">Model not downloaded</string>
+    <string name="privacy_text">Speech is processed locally on your device. No audio or documents are uploaded to the cloud.</string>
+    <string name="accuracy_note">Transcription may not be 100% accurate. Please review before exporting.</string>
+
+    <string name="perm_microphone">Microphone permission is required to record your voice.</string>
+    <string name="perm_storage">Storage permission is required to save and export documents.</string>
+    <string name="perm_grant">Grant</string>
+
+    <string name="error_audio">Audio recording not available</string>
+    <string name="error_model">Speech model not loaded. Download a model in Settings.</string>
+    <string name="error_empty">Nothing to export. Record some text first.</string>
+    <string name="permission_rationale_title">Permissions needed</string>
+    <string name="app_signature_hash" translatable="false">REPLACE_WITH_YOUR_RELEASE_SIGNATURE_SHA256</string>
+</resources>

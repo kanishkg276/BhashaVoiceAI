@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.BhashaVoiceAI" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorBackground">@color/background</item>
+        <item name="colorError">@color/error</item>
+    </style>
+    <style name="Theme.BhashaVoiceAI.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>
