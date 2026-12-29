@@ -36,9 +36,11 @@ jobs:
                      "cmake;3.22.1"
 
       - name: Grant execute permission for gradlew
-        run: chmod +x gradlew || true
+        working-directory: BhashaVoiceAI
+        run: chmod +x gradlew
 
       - name: Build debug APK
+        working-directory: BhashaVoiceAI
         run: ./gradlew assembleDebug --stacktrace --info
         env:
           GRADLE_OPTS: "-Xmx4g -XX:MaxMetaspaceSize=512m"
@@ -47,5 +49,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: BhashaVoiceAI-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: BhashaVoiceAI/app/build/outputs/apk/debug/*.apk
           retention-days: 30
