@@ -59,16 +59,15 @@ android {
     }
 
     sourceSets {
-        main {
-            jniLibs.srcDirs("src/main/jniLibs")
-            assets.srcDirs("src/main/assets")
-        }
-    }
-
-    lint {
-        disable("MissingTranslation", "ExtraTranslation")
+    getByName("main") {
+        jniLibs.srcDir("src/main/jniLibs")
+        assets.srcDir("src/main/assets")
     }
 }
+
+    lint {
+    disable += setOf("MissingTranslation", "ExtraTranslation")
+}}
 
 dependencies {
     implementation(platform("androidx.compose:compose-bom:2023.10.00"))
