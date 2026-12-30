@@ -20,13 +20,13 @@ android {
     }
 
     signingConfigs {
-        create("release") {
-            storeFile(rootProject.file("release-keystore.jks"))
-            storePassword(System.getenv("RELEASE_STORE_PASSWORD") ?: "")
-            keyAlias(System.getenv("RELEASE_KEY_ALIAS") ?: "")
-            keyPassword(System.getenv("RELEASE_KEY_PASSWORD") ?: "")
-        }
+    create("release") {
+        storeFile = rootProject.file("release-keystore.jks")
+        storePassword = System.getenv("RELEASE_STORE_PASSWORD") ?: ""
+        keyAlias = System.getenv("RELEASE_KEY_ALIAS") ?: ""
+        keyPassword = System.getenv("RELEASE_KEY_PASSWORD") ?: ""
     }
+}
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
