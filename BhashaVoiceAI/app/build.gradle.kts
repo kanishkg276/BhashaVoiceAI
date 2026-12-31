@@ -108,4 +108,6 @@ dependencies {
 
     // Logging
     implementation("androidx.startup:startup-runtime:1.1.1")
+
+    implementation("com.google.android.material:material:1.11.0")
 }
