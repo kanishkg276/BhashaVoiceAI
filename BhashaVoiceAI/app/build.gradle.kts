@@ -109,7 +109,3 @@ dependencies {
     // Logging
     implementation("androidx.startup:startup-runtime:1.1.1")
 }
-
-tasks.named("kaptKotlin") {
-    dependsOn(tasks.named("kaptGenerateStubsKotlin"))
-}
